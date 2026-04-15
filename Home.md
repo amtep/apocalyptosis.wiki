@@ -4,7 +4,7 @@ This will be a game about running a secret cult in the modern world. Recruit pri
 
 The game design takes a lot of inspiration from [Endgame: Singularity](https://github.com/singularity/singularity). Do check out that game!
 
-## TODO
+## Small TODO
 * Move game date display to the right
 * Get rid of 1-second delay before game date is visible
 * Add more regions (proposed: Europe, Near East, India, Far East, Africa, Australia)
@@ -12,7 +12,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * Limit UI frame rate
 * Don't recalculate texts every frame, but only when the Fluent files change or the text key changes or a text key is added
 
-## Longer term TODO
+## Large TODO
 * Add the four suspicion categories: Intelligence agencies (global), Scientific community (global), Police (per region), News (per region).
 * Add game speed setting.
 * Add base types and ability to buy new bases. (Building comes later)
