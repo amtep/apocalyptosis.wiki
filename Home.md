@@ -7,6 +7,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 ## TODO
 * Move game date display to the right
 * Get rid of 1-second delay before game date is visible
+* Add more regions (proposed: Europe, Near East, India, Far East, Africa, Australia)
 * Fix hotloading of individual FTL (Fluent) files
 
 ## Longer term TODO
