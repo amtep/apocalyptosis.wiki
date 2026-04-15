@@ -17,3 +17,4 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * Add base types and ability to buy new bases. (Building comes later)
 * Add followers: priests, mooks, goons. Start with 1 priest.
 * Add money counter.
+* Game intro at start.
