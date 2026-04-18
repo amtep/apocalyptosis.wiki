@@ -23,3 +23,4 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * Add a main menu with savegame selection and game load and new game
   - Add an options menu
     + Add a "time advances only on key press" option for accessibility.
+    + Input controls remapping
