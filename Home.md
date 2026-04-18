@@ -14,7 +14,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 ## Large TODO
 * Add the four suspicion categories: Intelligence agencies (global), Scientific community (global), Police (per region), News (per region).
 * Add game speed setting.
-* Add base types and ability to buy new bases. (Building comes later)
+* Add ability to buy new bases. (Building comes later)
 * Add followers: priests, mooks, goons. Start with 1 priest.
 * Add income/expense tooltip
 * Game intro at start.
