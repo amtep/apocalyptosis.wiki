@@ -18,3 +18,8 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * Add income/expense tooltip
 * Game intro at start.
 * Add pause state to game speed.
+* Add an AccessibilityNode tree for accessibility.
+* Add game save on exit
+* Add a main menu with savegame selection and game load and new game
+  - Add an options menu
+    + Add a "time advances only on key press" option for accessibility.
