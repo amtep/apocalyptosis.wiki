@@ -5,7 +5,6 @@ This will be a game about running a secret cult in the modern world. Recruit pri
 The game design takes a lot of inspiration from [Endgame: Singularity](https://github.com/singularity/singularity). Do check out that game!
 
 ## Small TODO
-* Move game date display to the right
 * Get rid of 1-second delay before game date is visible
 * Fix hotloading of individual FTL (Fluent) files
 * Limit UI frame rate
