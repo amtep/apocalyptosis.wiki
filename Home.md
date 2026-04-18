@@ -9,6 +9,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * Fix hotloading of individual FTL (Fluent) files
 * Limit UI frame rate
 * Don't recalculate texts every frame, but only when the Fluent files change or the text key changes or a text key is added
+* Get images for the game speed arrows, and highlight the current game speed somehow
 
 ## Large TODO
 * Add the four suspicion categories: Intelligence agencies (global), Scientific community (global), Police (per region), News (per region).
@@ -16,3 +17,4 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * Add followers: priests, mooks, goons. Start with 1 priest.
 * Add income/expense tooltip
 * Game intro at start.
+* Add pause state to game speed.
