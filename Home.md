@@ -7,7 +7,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 ## Small TODO
 * Fix hotloading of individual FTL (Fluent) files
 * Recalculate texts when the Fluent files change or the text key changes or a text key is added
-* Get images for the game speed arrows, and highlight the current game speed somehow
+* Get images for the game speed arrows and the pause button
 * Place region labels by their center, not by the top left. This is tricky because the center should be calculated for the region label only, not for the bases under it. (Benefit: label placement does not shift when the screen resolution changes and the text size becomes proportionally bigger or smaller.) (Alternative: make text size independent of screen resolution)
 * adjust clippy settings (check tiger validator for examples)
 * add doc comments everywhere
@@ -19,10 +19,10 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
     - Add ability to build new bases, as a project that takes time.
 * Add UI for followers. (Ideally, a space under each base where followers are visible and walk around...)
 * Game intro at start.
-* Add pause state to game speed.
 * Add an AccessibilityNode tree for accessibility.
 * Add game save on exit
 * Add a main menu with savegame selection and game load and new game
   - Add an options menu
     + Add a "time advances only on key press" option for accessibility.
     + Input controls remapping
+* Make the pause and speed buttons indicate the current pause and speed state
