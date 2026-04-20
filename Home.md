@@ -5,10 +5,9 @@ This will be a game about running a secret cult in the modern world. Recruit pri
 The game design takes a lot of inspiration from [Endgame: Singularity](https://github.com/singularity/singularity). Do check out that game!
 
 ## Small TODO
-* Get rid of 1-second delay before game date is visible
 * Fix hotloading of individual FTL (Fluent) files
 * Limit UI frame rate
-* Don't recalculate texts every frame, but only when the Fluent files change or the text key changes or a text key is added
+* Recalculate texts when the Fluent files change or the text key changes or a text key is added
 * Get images for the game speed arrows, and highlight the current game speed somehow
 * Place region labels by their center, not by the top left. This is tricky because the center should be calculated for the region label only, not for the bases under it. (Benefit: label placement does not shift when the screen resolution changes and the text size becomes proportionally bigger or smaller.) (Alternative: make text size independent of screen resolution)
 * adjust clippy settings (check tiger validator for examples)
