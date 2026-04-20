@@ -13,7 +13,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * Place region labels by their center, not by the top left. This is tricky because the center should be calculated for the region label only, not for the bases under it. (Benefit: label placement does not shift when the screen resolution changes and the text size becomes proportionally bigger or smaller.) (Alternative: make text size independent of screen resolution)
 * adjust clippy settings (check tiger validator for examples)
 * add doc comments everywhere
-* update funds tooltip only when it's opened and while it's open, for efficiency 
+* update funds tooltip only when it's opened and while it's open, for efficiency. (But checking every frame whether it's open is probably not an improvement)
 
 ## Large TODO
 * Add the four suspicion categories: Intelligence agencies (global), Scientific community (global), Police (per region), News (per region).
