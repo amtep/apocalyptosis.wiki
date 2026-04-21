@@ -1,6 +1,6 @@
 Welcome to the Apocalyptosis wiki!
 
-This will be a game about running a secret cult in the modern world. Recruit priests, mooks, and goons. Develop bases around the world. Discover deeper secrets of the deeper truths. Stay hidden.
+This will be a game about running a secret cult in the modern world. Recruit priests, goons, and minions. Develop bases around the world. Discover deeper secrets of the deeper truths. Stay hidden.
 
 The game design takes a lot of inspiration from [Endgame: Singularity](https://github.com/singularity/singularity). Do check out that game!
 
