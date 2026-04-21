@@ -17,7 +17,6 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * Add the four suspicion categories: Intelligence agencies (global), Scientific community (global), Police (per region), News (per region).
 * Add ability to buy new bases.
     - Add ability to build new bases, as a project that takes time.
-* Add UI for followers. (Ideally, a space under each base where followers are visible and walk around...)
 * Game intro at start.
 * Add an AccessibilityNode tree for accessibility.
 * Add game save on exit
