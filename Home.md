@@ -11,6 +11,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * adjust clippy settings (check tiger validator for examples)
 * add doc comments everywhere
 * update funds tooltip only when it's opened and while it's open, for efficiency. (But checking every frame whether it's open is probably not an improvement)
+* change main menu buttons to react to Clicked instead of Pressed
 
 ## Large TODO
 * Add the four suspicion categories: Intelligence agencies (global), Scientific community (global), Police (per region), News (per region).
