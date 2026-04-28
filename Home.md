@@ -24,3 +24,5 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
        * resolutions
     + Add a "time advances only on key press" option for accessibility.
     + Input controls remapping
+* keyboard navigation for main menu and its submenus
+* keyboard navigation in game
