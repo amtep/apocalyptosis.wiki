@@ -28,3 +28,4 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
   + Input controls remapping
 * keyboard navigation for main menu and its submenus
 * keyboard navigation in game
+* write savefiles by writing to a backup and then renaming
