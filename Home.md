@@ -20,12 +20,11 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * Add an AccessibilityNode tree for accessibility.
 * Add game save on exit
 * Handle errors on save or load
-* Add a main menu with savegame selection and game load and new game
-  - Add an options menu
-    + Add video settings:
-       * windowed, borderless windowed, fullscreen
-       * resolutions
-    + Add a "time advances only on key press" option for accessibility.
-    + Input controls remapping
+* Add an options menu
+  + Add video settings:
+     * windowed, borderless windowed, fullscreen
+     * resolutions
+  + Add a "time advances only on key press" option for accessibility.
+  + Input controls remapping
 * keyboard navigation for main menu and its submenus
 * keyboard navigation in game
