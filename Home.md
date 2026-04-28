@@ -12,6 +12,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * tooltip for follower display
 * populate load game buttons with save metadata
 * autosave when new game starts
+* check that savefiles end in `.save`
 
 ## Large TODO
 * Add ability to buy new bases.
