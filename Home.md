@@ -13,6 +13,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * disable Load Game and Continue buttons when there are no saved games
 
 ## Large TODO
+* Add an ESC menu that pauses the game and allows Load Game, Settings, Exit, Resume
 * Add ability to buy new bases.
     - Add ability to build new bases, as a project that takes time.
 * Game intro at start.
@@ -28,3 +29,4 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
   + Input controls remapping
 * keyboard navigation for main menu and its submenus
 * keyboard navigation in game
+* Add a glossary to main menu and ESC menu
