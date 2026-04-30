@@ -11,6 +11,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * update funds tooltip only when it's opened and while it's open, for efficiency. (But checking every frame whether it's open is probably not an improvement)
 * tooltip for follower display
 * disable Load Game and Continue buttons when there are no saved games
+* enable scroll wheel for scrolling
 
 ## Large TODO
 * Add ability to buy new bases.
