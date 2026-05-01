@@ -5,7 +5,6 @@ This will be a game about running a secret cult in the modern world. Recruit pri
 The game design takes a lot of inspiration from [Endgame: Singularity](https://github.com/singularity/singularity). Do check out that game!
 
 ## Small TODO
-* Get images for the game speed arrows and the pause button
 * adjust clippy settings (check tiger validator for examples)
 * add doc comments everywhere
 * update funds tooltip only when it's opened and while it's open, for efficiency. (But checking every frame whether it's open is probably not an improvement)
