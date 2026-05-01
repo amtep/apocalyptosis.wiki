@@ -16,7 +16,6 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * Add an AccessibilityNode tree for accessibility.
 * Add game save on exit
 * Handle errors on save or load (Needs new moonshine_save release)
-* Add a Continue button to main menu
 * Add an options menu
   + Add video settings:
      * windowed, borderless windowed, fullscreen
