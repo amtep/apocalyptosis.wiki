@@ -14,8 +14,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 
 ## Large TODO
 * Add an ESC menu that pauses the game and allows Load Game, Settings, Exit, Resume
-* Add ability to buy new bases.
-    - Add ability to build new bases, as a project that takes time.
+* Add ability to build new bases, as a project that takes time.
 * Add an AccessibilityNode tree for accessibility.
 * Add game save on exit
 * Handle errors on save or load (Needs new moonshine_save release)
