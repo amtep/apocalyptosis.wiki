@@ -10,7 +10,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
   + Related: Game control keys should be discoverable. The easiest way is to provide key mapping in the settings.
   + Related: Provide audio cues when events interrupt the flow of the game.
 * The game should be playable with controllers.  
-  Rationale: Accessibility aids for people with limited mobility are sometimes based on popular game controllers.
+  Rationale: Accessibility aids for people with limited mobility are often based on popular game controllers.
 
 ## Small TODO
 * add doc comments everywhere
