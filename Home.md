@@ -11,8 +11,6 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
   + Related: Provide audio cues when events interrupt the flow of the game.
 * The game should be playable with controllers.  
   Rationale: Accessibility aids for people with limited mobility are sometimes based on popular game controllers.
-* The game should have a mode where game time only advances when a key is pressed.  
-  Rationale: This helps people who need a lot of time to examine the screen or react to changes.
 
 ## Small TODO
 * add doc comments everywhere
@@ -30,7 +28,6 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
   + Add video settings:
      * windowed, borderless windowed, fullscreen
      * resolutions
-  + Add a "time advances only on key press" option for accessibility.
   + Input controls remapping
 * keyboard navigation for main menu and its submenus
 * keyboard navigation in game
