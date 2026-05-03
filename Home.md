@@ -18,8 +18,25 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * fix spacing of speed buttons
 
 ## Large TODO
+* Task display on bases (should hide priest tasks if no priests, minion tasks if no minions)
+* UI for switching tasks on bases (maybe combine with task display, if it's a drop-down selector)
+* Make recruitment task work. Only recruits minions. Recruiting goons takes a discovery.
+* UI for transfering followers to another base
+* Add discovery tree and make research task work.
+  + Allow tasks to depend on a discovery to be unlocked.
 * Add an ESC menu that pauses the game and allows Load Game, Settings, Exit, Resume
 * Add ability to build new bases, as a project that takes time.
+* Add expeditions that uncover things.
+  + Expeditions are local to a region and must be started from a base in that region.
+  + Expeditions take a set number of followers of each type and take time.
+  + Expeditions have an initial cost and a daily cost.
+* Add consequences for negative funds. Pay interest? Bankruptcy and end of game if too negative?
+* Add ability to subvert politicians.
+  + Politicians are local to a region.
+  + They reduce police suspicion but increase intelligence suspicion.
+  + Unlocked by a discovery: insider trading, which increases funds by 0.1% per day per politician
+  + Starting some expeditions uses up a subverted politician.
+  + Random politician names?
 * Add an AccessibilityNode tree for accessibility.
 * Add game save on exit
 * Handle errors on save or load (Needs new moonshine_save release)
