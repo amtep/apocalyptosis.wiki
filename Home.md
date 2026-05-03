@@ -14,7 +14,6 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 
 ## Small TODO
 * add doc comments everywhere
-* update funds tooltip only when it's opened and while it's open, for efficiency. (But checking every frame whether it's open is probably not an improvement)
 * tooltip for follower display
 * fix spacing of speed buttons
 
