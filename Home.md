@@ -11,6 +11,9 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
   + Related: Provide audio cues when events interrupt the flow of the game.
 * The game should be playable with controllers.  
   Rationale: Accessibility aids for people with limited mobility are often based on popular game controllers.
+* The UI should not flicker.
+  Examples of flicker are a blank frame between scenes, or a UI element jumping between frames, or only being visible for a few frames.  
+  Rationale: Flicker is very visually disturbing for some people. It's also a quality issue in general.
 
 ## Small TODO
 * add doc comments everywhere
