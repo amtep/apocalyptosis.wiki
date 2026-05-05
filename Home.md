@@ -18,7 +18,6 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 ## Small TODO
 * add doc comments everywhere
 * tooltip for follower display
-* fix spacing of speed buttons
 
 ## Large TODO
 * Task display on bases (should hide priest tasks if no priests, minion tasks if no minions)
