@@ -17,8 +17,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 
 ## Small TODO
 * add doc comments everywhere
-* tooltip for follower display
-* tooltip for base icons
+
 
 ## Large TODO
 * Task display on bases (should hide priest tasks if no priests, minion tasks if no minions)
@@ -27,7 +26,6 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * UI for transfering followers to another base
 * Add discovery tree and make research task work.
   + Allow tasks to depend on a discovery to be unlocked.
-* Add an ESC menu that pauses the game and allows Load Game, Settings, Exit, Resume
 * Add ability to build new bases, as a project that takes time.
 * Add expeditions that uncover things.
   + Expeditions are local to a region and must be started from a base in that region.
@@ -41,7 +39,6 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
   + Starting some expeditions uses up a subverted politician.
   + Random politician names?
 * Add an AccessibilityNode tree for accessibility.
-* Add game save on exit
 * Handle errors on save or load (Needs new moonshine_save release)
 * Add an options menu
   + Add video settings:
