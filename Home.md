@@ -24,6 +24,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * UI for switching tasks on bases (maybe combine with task display, if it's a drop-down selector)
 * show recruitment progress on bases
 * congratulatory popup when first minion is recruited
+* explanatory popup when first started recruiting
 * UI for transfering followers to another base
 * Add discovery tree and make research task work.
   + Allow tasks to depend on a discovery to be unlocked.
