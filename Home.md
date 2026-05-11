@@ -20,6 +20,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 
 
 ## Large TODO
+* Put the difficulty in the save metadata and show it in the load menu
 * Task display on bases (should hide priest tasks if no priests, minion tasks if no minions)
 * UI for switching tasks on bases (maybe combine with task display, if it's a drop-down selector)
 * show recruitment progress on bases
