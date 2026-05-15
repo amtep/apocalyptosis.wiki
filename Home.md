@@ -20,6 +20,7 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 
 
 ## Large TODO
+* discovered discoveries should be shown in reverse order of discovery
 * Task display on bases (should hide priest tasks if no priests, minion tasks if no minions)
 * show recruitment progress on bases
 * congratulatory popup when first minion is recruited
