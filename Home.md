@@ -25,8 +25,6 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * show recruitment progress on bases
 * Add a "promote minion to priest" task
 * UI for transfering followers to another base
-* Add discovery tree and make research task work.
-  + make regions depend on a discovery to be unlocked
 * Add ability to build new bases, as a project that takes time.
 * Add expeditions that uncover things.
   + Expeditions are local to a region and must be started from a base in that region.
