@@ -23,8 +23,6 @@ The game design takes a lot of inspiration from [Endgame: Singularity](https://g
 * discovered discoveries should be shown in reverse order of discovery
 * Task display on bases (should hide priest tasks if no priests, minion tasks if no minions)
 * show recruitment progress on bases
-* congratulatory popup when first minion is recruited
-* explanatory popup when first started recruiting
 * Add a "promote minion to priest" task
 * UI for transfering followers to another base
 * Add discovery tree and make research task work.
